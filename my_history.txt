@@ -1,0 +1,12 @@
+    1  ls
+    2  git config --global user.name "[Enter user name]"
+    3  git config --global user.name
+    4  git config --global user.email "[Enter user email]"
+    5  cat .gitconfig 
+    6  cd Desktop
+    7  clear
+    8  mkdir first-project
+    9  cd first-project
+   10  code .
+   11  history
+   12  history >> my_history.txt
